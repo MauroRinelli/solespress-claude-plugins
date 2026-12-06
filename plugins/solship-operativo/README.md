@@ -1,6 +1,6 @@
 # Solship Operativo per Claude
 
-![Solship](assets/solship-logo.png)
+![Solship](.claude-plugin/icon.png)
 
 Plugin di nir srl per usare il TMS Solship (https://soltms.net) da Claude tramite il proprio account Solship autorizzato.
 

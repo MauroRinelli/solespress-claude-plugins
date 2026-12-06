@@ -1,6 +1,6 @@
 # Labelsol per Claude
 
-![Labelsol](assets/logo.png)
+![Labelsol](.claude-plugin/icon.png)
 
 Labelsol è un servizio di Solespress (NIR SRL) per ottenere preventivi di spedizione
 e preparare un Modulo Ordine di Servizio (MOS) senza un account Solship.

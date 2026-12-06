@@ -16,5 +16,6 @@
     "italia",
     "logistica"
   ],
-  "privacyPolicyUrl": "https://labelsol.org/privacy"
+  "privacyPolicyUrl": "https://labelsol.org/privacy",
+  "icon": ".claude-plugin/icon.png"
 }

@@ -17,5 +17,6 @@
     "logistica",
     "tms"
   ],
-  "privacyPolicyUrl": "https://soltms.net/solship-privacy.html"
+  "privacyPolicyUrl": "https://soltms.net/solship-privacy.html",
+  "icon": ".claude-plugin/icon.png"
 }
