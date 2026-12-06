@@ -17,5 +17,9 @@
     "logistica"
   ],
   "privacyPolicyUrl": "https://labelsol.org/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://solespress.it/contatti/",
+  "repository": "https://github.com/MauroRinelli/solespress-claude-plugins",
+  "documentationUrl": "https://github.com/MauroRinelli/solespress-claude-plugins/tree/main/plugins/labelsol",
+  "termsOfServiceUrl": "https://labelsol.org/termini"
 }

@@ -18,5 +18,9 @@
     "tms"
   ],
   "privacyPolicyUrl": "https://soltms.net/solship-privacy.html",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://soltms.net/solship-supporto.html",
+  "repository": "https://github.com/MauroRinelli/solespress-claude-plugins",
+  "documentationUrl": "https://github.com/MauroRinelli/solespress-claude-plugins/tree/main/plugins/solship-operativo",
+  "termsOfServiceUrl": "https://soltms.net/solship-termini.html"
 }
