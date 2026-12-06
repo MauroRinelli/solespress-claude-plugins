@@ -1,0 +1,21 @@
+{
+  "name": "solship-operativo",
+  "displayName": "Solship Operativo",
+  "version": "1.0.0",
+  "description": "Collega il tuo account Solship per preparare ed emettere lettere di vettura reali con riepilogo e conferma esplicita, recuperare etichette PDF, consultare spedizioni, tracking e report.",
+  "author": {
+    "name": "nir srl",
+    "email": "info@solespress.it",
+    "url": "https://soltms.net"
+  },
+  "homepage": "https://soltms.net",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "spedizioni",
+    "lettere-di-vettura",
+    "tracking",
+    "logistica",
+    "tms"
+  ],
+  "privacyPolicyUrl": "https://soltms.net/solship-privacy.html"
+}

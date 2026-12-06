@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solship": {
+      "type": "http",
+      "url": "https://soltms.net/mcp"
+    }
+  }
+}

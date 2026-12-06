@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "labelsol": {
+      "type": "http",
+      "url": "https://labelsol.org/mcp/public-shipping"
+    }
+  }
+}
