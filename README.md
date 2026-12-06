@@ -8,7 +8,7 @@ Questo repository contiene i plugin per Claude pubblicati da nir srl (Solespress
 Installazione in Claude Code:
 
 ```
-/plugin marketplace add <owner>/solespress-claude-plugins
+/plugin marketplace add MauroRinelli/solespress-claude-plugins
 /plugin install labelsol@solespress
 /plugin install solship-operativo@solespress
 ```
