@@ -12,7 +12,7 @@ di identità, pagante, prezzi, pagamento, firma e anti-doppione.
 ## FedEx
 
 1. Identifica il pagante registrato, mittente e destinatario, senza confonderli. Un cliente opera
-   solo per se stesso; un admin deve indicare il pagante registrato. Non richiedere credenziali in chat.
+   solo per se stesso; un admin deve indicare il pagante registrato. Non chiedere dati di accesso in chat.
 2. Raccogli colli, pesi, misure, servizio, descrizione merce, valore dichiarato e valuta richiesti
    dallo schema. Non inventare dati, prezzi o servizi e rispetta i limiti geografici del server.
 3. Usa `prepare_lv_fedex` per preparare la LV. Conserva request_id, snapshot e confirmation_token
@@ -40,7 +40,7 @@ di identità, pagante, prezzi, pagamento, firma e anti-doppione.
    Solo dopo usa `conferma_import_documento_lv` con contratto e firma della review invariati
    e confirmFinalize=true. Non passare reviewedRows in questo passo.
 5. Usa `finalizza_import_documento` con il contract phase=finalize_confirmed, signature e
-   finalizeConfirmation restituiti dal server. Non costruire firme o token. Il server verifica
+   finalizeConfirmation restituiti dal server. Non costruire firme o codici di conferma. Il server verifica
    permessi, dati, pagamento e idempotenza. `commit_import_documento` crea esclusivamente bozze.
 6. Una correzione richiede nuova revisione e nuove conferme pertinenti. Non alterare il contratto.
 

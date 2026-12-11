@@ -1,7 +1,7 @@
 {
   "name": "labelsol",
   "displayName": "Labelsol",
-  "version": "1.1.13",
+  "version": "1.1.14",
   "description": "Preventivi di spedizione con soli dati logistici, preparazione del Modulo Ordine di Servizio (MOS), pagamento esterno SumUp e ricevuta non fiscale. Non emette automaticamente spedizioni o lettere di vettura.",
   "author": {
     "name": "Solespress (NIR SRL)",
