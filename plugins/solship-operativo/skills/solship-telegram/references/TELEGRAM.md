@@ -42,7 +42,7 @@ I comandi amministrativi includono:
 | Comando | Funzione |
 |---|---|
 | `/skill lista` | Elenca le procedure operative. |
-| `/skill usa <nome>` | Attiva la procedura selezionata. |
+| `/skill usa NOME` | Attiva la procedura selezionata. |
 | `/skill esci` | Esce dalla modalità procedura. |
 
 La modalità procedura ha una scadenza di 30 minuti di inattività.
@@ -54,9 +54,3 @@ I bot personali sono collegati all'account del proprietario e ne applicano i per
 ## Formati dei messaggi
 
 Il percorso di conversazione esaminato legge il testo dei messaggi e gestisce i pulsanti. Questa guida non attribuisce al bot funzioni di interpretazione di vocali, fotografie o PDF ricevuti.
-
-## Fonti del repository
-
-- artifacts/api-server/backend/services/telegramBot.js
-- artifacts/api-server/backend/services/telegramLinks.js
-- replit.md

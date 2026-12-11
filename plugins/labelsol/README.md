@@ -1,7 +1,5 @@
 # Labelsol per Claude
 
-![Labelsol](.claude-plugin/icon.png)
-
 Labelsol è un servizio di Solespress (NIR SRL) per ottenere preventivi di spedizione
 e preparare un Modulo Ordine di Servizio (MOS) senza un account Solship.
 
@@ -18,12 +16,12 @@ Italia, un collo fino a 25 kg, salvo disponibilità.
 
 ## Cosa contiene
 
-- `skills/labelsol/SKILL.md`: procedura guidata per preventivo, MOS, conferma, pagamento e recupero.
-- `.mcp.json`: un solo server MCP remoto, `https://labelsol.org/mcp/public-shipping`, senza autenticazione.
-  Le autorizzazioni sui singoli ordini sono gestite dal server con token per ordine.
+- Una skill `labelsol`: procedura guidata per preventivo, MOS, conferma, pagamento e recupero.
+- Un collegamento al server remoto Labelsol, senza accesso con account.
+  Le autorizzazioni sui singoli ordini sono gestite dal server, ordine per ordine.
 
 ## Dati trattati e destinazioni
 
 I dati di spedizione (indirizzi, recapiti, contenuto, valore, nome ed email dell'acquirente) vengono inviati
-solo al server Labelsol indicato sopra. Il pagamento avviene sulla pagina SumUp aperta dall'utente.
-Privacy: https://labelsol.org/privacy · Termini: https://labelsol.org/termini · Supporto: https://solespress.it/contatti/
+solo al server Labelsol. Il pagamento avviene sulla pagina SumUp aperta dall'utente.
+Privacy, termini e supporto sono indicati nella scheda del plugin.

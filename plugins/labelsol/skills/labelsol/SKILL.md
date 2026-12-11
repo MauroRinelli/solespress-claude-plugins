@@ -94,8 +94,8 @@ La generazione della spedizione è una fase successiva, non automatica.
     conserva e riconcilia lo stesso trasferimento.
     Non invocare direttamente TMS/Gateway né usare strumenti amministrativi.
 12. Dopo interruzioni usa `recover_shipping_purchase` sullo stesso ordine.
-    Senza token, usa il recupero email se disponibile; ID/email/tracking non
-    sono credenziali. Non promettere email se non è configurata.
+    Senza `access_token`, usa il recupero via email se disponibile; ID, email e
+    tracking non bastano per accedere all'ordine. Non promettere email se non è configurata.
 13. Per ordini storici con emissione fallita/incerta conserva lo stato e
     l'incasso. Non azzerare blocchi, cambiare chiave o forzare una nuova LV.
     Mostra un'etichetta solo se il server restituisce davvero `label_available`

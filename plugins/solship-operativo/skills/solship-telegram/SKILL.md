@@ -14,4 +14,4 @@ description: "Spiega il collegamento Telegram a Solship, i comandi del bot princ
 5. Per emissioni e invii ricordare che restano i controlli e le conferme della procedura operativa applicabile.
 6. Non dichiarare attivi bot o notifiche e non attribuire al pacchetto capacità di eseguire operazioni.
 
-Questa skill è una guida di consultazione. Non installa bot, non collega account e non autorizza invii. Le operazioni MCP seguono i permessi e le conferme del collegamento.
+Questa skill è una guida di consultazione. Non attiva bot, non collega account e non autorizza invii. Le operazioni MCP seguono i permessi e le conferme del collegamento.

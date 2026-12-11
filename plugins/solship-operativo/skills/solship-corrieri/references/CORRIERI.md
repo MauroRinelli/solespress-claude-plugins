@@ -44,10 +44,3 @@ Le piattaforme sono distinte dal vettore che esegue il trasporto. Questo documen
 ## Classificazioni
 
 “Da verificare” è una classificazione provvisoria, non un corriere.
-
-## Fonti del repository
-
-- artifacts/api-server/backend/config/seedData.js
-- artifacts/solship/public/js/components/NewShipmentPage.js
-- artifacts/solship/public/js/components/TrackingPage.js
-- .agents/skills/corrieri-sendcloud-paccofacile/SKILL.md

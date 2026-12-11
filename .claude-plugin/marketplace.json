@@ -1,8 +1,21 @@
 {
   "name": "solespress",
-  "owner": { "name": "nir srl (Solespress)", "email": "info@solespress.it" },
+  "owner": {
+    "name": "nir srl (Solespress)"
+  },
+  "metadata": {
+    "description": "Plugin Claude di Solespress: Labelsol e Solship Operativo."
+  },
   "plugins": [
-    { "name": "labelsol", "source": "./plugins/labelsol", "description": "Preventivi di spedizione, MOS, pagamento SumUp e ricevuta non fiscale." },
-    { "name": "solship-operativo", "source": "./plugins/solship-operativo", "description": "Lettere di vettura reali, etichette, tracking e report tramite account Solship." }
+    {
+      "name": "labelsol",
+      "source": "./plugins/labelsol",
+      "description": "Preventivi di spedizione, MOS, pagamento SumUp e ricevuta non fiscale."
+    },
+    {
+      "name": "solship-operativo",
+      "source": "./plugins/solship-operativo",
+      "description": "Lettere di vettura reali, etichette, tracking e report tramite account Solship."
+    }
   ]
 }

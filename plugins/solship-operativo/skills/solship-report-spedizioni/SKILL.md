@@ -29,10 +29,10 @@ il server decide quali spedizioni l'account collegato può vedere e non va mai a
    come tabella nella conversazione. Non promettere file Excel o PDF scaricabili.
 6. Riporta solo ciò che gli strumenti restituiscono. Se il risultato è vuoto o limitato dal parametro `limit`,
    dillo: non dichiarare l'elenco completo se non lo è. Non inventare campi, filtri per data o per corriere
-   che gli strumenti non accettano (vedi `references/campi-e-limiti.md`).
+   che gli strumenti non accettano (vedi [campi e limiti](references/campi-e-limiti.md)).
 
 ## Regole
 
 - Nessuna operazione con effetti: niente creazione, invio email, documenti contabili o pagamenti.
 - Non mostrare dati di altri clienti; se lo strumento risponde "non trovata", comunicalo senza provare alternative.
-- Non chiedere né usare password, token o credenziali.
+- Non chiedere né usare dati di accesso in chat.
